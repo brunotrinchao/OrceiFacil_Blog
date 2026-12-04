@@ -1,9 +1,10 @@
 ---
 title: "Termo de Garantia de Mão de Obra: O Que a Lei Exige e O Que Você Não Precisa Cobrir"
-description: "## Resumo Introdotório"
+description: "Entenda o que a lei exige no termo de garantia de mão de obra, o que você não precisa cobrir e como escrever um termo claro que protege você e o cliente."
 topic: "Termo de garantia de mão de obra: o que a lei exige e o que você não precisa cobrir"
 slug: "termo-de-garantia-de-mao-de-obra-o-que-a-lei-exige-e-o-que-v"
 date: "2026-09-08"
+updatedAt: "2026-12-04"
 category: "Contratos e Proteção Jurídica"
 categorySlug: "juridico-contratos"
 image: "https://res.cloudinary.com/dpeaqezkb/image/upload/v1788894132/production/orcei-facil/blog/termo-de-garantia-de-mao-de-obra-o-que-a-lei-exige-e-o-que-v.jpg"
@@ -24,8 +25,6 @@ faq:
 ---
 
 # Termo de Garantia de Mão de Obra: O Que a Lei Exige e O Que Você Não Precisa Cobrir
-
-## Resumo Introdotório
 
 O termo de garantia de mão de obra é um documento fundamental em qualquer contrato de prestação de serviços. Ele define as responsabilidades e os prazos para a realização de um trabalho ou serviço, garantindo que ambos os contratantes estejam cientes das expectativas e dos riscos envolvidos. No entanto, muitos profissionais e empresas ainda não entendem claramente o que a lei exige e o que é necessário incluir em um termo de garantia de mão de obra. Neste artigo, vamos explorar os aspectos legais e práticos de um termo de garantia de mão de obra, para que você possa criar orçamentos profissionais e fechar mais vendas.
 
