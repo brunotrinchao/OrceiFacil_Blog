@@ -31,3 +31,8 @@ npm run generate-posts   # gera os posts do dia (precisa de GEMINI_API_KEY no .e
 ```
 
 Variáveis: ver `.env.example` (`NUXT_PUBLIC_SITE_URL`, `GEMINI_API_KEY`, `POSTS_PER_DAY=1`, `TIMEZONE=America/Sao_Paulo`).
+
+## Compartilhamento e visualizações
+
+- Cada post tem botão **Compartilhar** (Web Share API nativa no celular; copiar link, WhatsApp e X no desktop).
+- O contador de visualizações usa **Upstash Redis (key-value serverless, gratuito)** — sem banco de dados tradicional: `GET/POST /api/views/<slug>`, 1 contagem por sessão, só no navegador. Sem `UPSTASH_REDIS_REST_URL` e `UPSTASH_REDIS_REST_TOKEN` na Vercel, o contador só não aparece. Passo a passo em `docs/contador-e-compartilhamento.md`.
