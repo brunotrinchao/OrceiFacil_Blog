@@ -4,8 +4,11 @@ const route = useRoute()
 const siteUrl = config.public.siteUrl || 'https://blog.orceifacil.com.br'
 
 // Buscar todos os posts da coleção 'posts' usando API v3 do @nuxt/content
-const { data: posts } = await useAsyncData('all-posts', () => 
+// Só os campos que a home usa: antes vinha o corpo completo de todos os
+// posts no payload da página, o que pesava a home com 43+ artigos.
+const { data: posts } = await useAsyncData('all-posts', () =>
   queryCollection('posts')
+    .select('title', 'description', 'slug', 'date', 'category', 'categorySlug', 'image', 'readTime')
     .order('date', 'DESC')
     .all()
 )
@@ -199,8 +202,12 @@ useHead({
           <NuxtLink :to="getPostLink(featuredPost)" class="block rounded-2xl overflow-hidden aspect-[16/9] shadow-lg border border-surface-line group">
             <img
               v-if="featuredPost.image"
-              :src="featuredPost.image"
+              :src="optimizeImage(featuredPost.image)"
               :alt="featuredPost.title"
+              width="1200"
+              height="675"
+              fetchpriority="high"
+              decoding="async"
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div v-else class="w-full h-full bg-gradient-to-br from-brand-soft via-surface-soft to-white flex items-center justify-center text-brand font-bold text-4xl">⚡</div>
