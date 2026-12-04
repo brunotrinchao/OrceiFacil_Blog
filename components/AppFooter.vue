@@ -31,6 +31,14 @@
             <li><NuxtLink to="/blog/categoria/pintura" class="hover:text-white transition-colors">Pintura e Acabamento</NuxtLink></li>
             <li><NuxtLink to="/blog/categoria/reformas" class="hover:text-white transition-colors">Reformas e Obras</NuxtLink></li>
             <li><NuxtLink to="/blog/categoria/vendas" class="hover:text-white transition-colors">Técnicas de Vendas</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/climatizacao" class="hover:text-white transition-colors">Ar-Condicionado e Refrigeração</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/marcenaria" class="hover:text-white transition-colors">Marcenaria e Montagem de Móveis</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/serralheria" class="hover:text-white transition-colors">Serralheria e Estruturas Metálicas</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/gesso-drywall" class="hover:text-white transition-colors">Gesso e Drywall</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/limpeza-conservacao" class="hover:text-white transition-colors">Limpeza Pós-Obra e Conservação</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/seguranca-eletronica" class="hover:text-white transition-colors">Segurança Eletrônica e Telecom</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/gestao-financeira" class="hover:text-white transition-colors">Gestão Financeira e Precificação</NuxtLink></li>
+            <li><NuxtLink to="/blog/categoria/juridico-contratos" class="hover:text-white transition-colors">Contratos e Proteção Jurídica</NuxtLink></li>
           </ul>
         </div>
 

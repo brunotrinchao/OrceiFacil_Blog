@@ -31,7 +31,7 @@ const TOPICS_FILE = path.join(__dirname, '../content/topics.json')
 // Variáveis de ambiente
 const apiKey = process.env.GEMINI_API_KEY
 const modelName = process.env.MODEL || 'gemini-2.5-flash'
-const postsPerDay = parseInt(process.env.POSTS_PER_DAY || '3', 10)
+const postsPerDay = parseInt(process.env.POSTS_PER_DAY || '1', 10)
 const timezone = process.env.TIMEZONE || 'America/Sao_Paulo'
 
 // Cloudinary
@@ -679,15 +679,23 @@ ${existingTitles}`
   postData.category = categoryInfo.category
   postData.categorySlug = categoryInfo.categorySlug
   postData.slug = (postData.slug || 'post').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9-]/g, '-')
+    .replace(/-+/g, '-').replace(/^-|-$/g, '')
+  // Slugs antigos foram truncados pelo nome do arquivo e 2 terminam com hífen;
+  // os novos são cortados em no máximo 70 caracteres, num limite de palavra.
+  if (postData.slug.length > 70) {
+    postData.slug = postData.slug.slice(0, 70).replace(/-[^-]*$/, '')
+  }
 
   // Gerar imagem temática por IA na criação do post
   const coverImagePath = await generateCoverImage(postData.slug, postData.category, postData.title, postData.imagePrompt, topicItem)
   postData.image = coverImagePath
 
-  // Validação
+  // Validação — BLOQUEIA a publicação em vez de só avisar.
+  // Antes era só console.warn, e foi assim que 3 posts com descrição
+  // placeholder ("Resumo introdutório completo de 2 parágrafos") foram parar no ar.
   const validation = validatePost(postData, existingSlugs)
   if (!validation.isValid) {
-    console.warn(`⚠️ Alertas de validação para o post "${postData.title}":`, validation.errors)
+    throw new Error(`Validação falhou para "${postData.title}": ${validation.errors.join(' | ')}`)
   }
 
   // Remover seção repetida do FAQ no corpo do texto (pois será renderizada exclusivamente pelo FaqAccordion)
@@ -767,17 +775,36 @@ async function main() {
   }
 
   if (candidateTopics.length === 0) {
-    console.log('🎉 Todos os tópicos da lista content/topics.json já foram gerados!')
-    process.exit(0)
+    // Antes era exit(0) silencioso: foi assim que o blog ficou 79 dias parado
+    // (16/09 a 04/12/2026) sem ninguém perceber. Agora falha e o workflow fica vermelho.
+    console.error('❌ Fila de tópicos esgotada: todos os tópicos de content/topics.json já foram gerados. Adicione novos tópicos antes do próximo ciclo.')
+    process.exit(1)
   }
 
-  // Embaralhamento aleatório (Fisher-Yates Shuffle)
-  for (let i = candidateTopics.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [candidateTopics[i], candidateTopics[j]] = [candidateTopics[j], candidateTopics[i]]
+  // Ordem determinística em rodízio por categoria (sem sorteio).
+  // Antes era Fisher-Yates aleatório, então não existia calendário editorial:
+  // ninguém sabia o que seria publicado amanhã. Agora os tópicos saem
+  // intercalados por categoria, na ordem de content/topics.json, e a fila
+  // corresponde exatamente a docs/calendario-editorial.md.
+  const byCategory = new Map()
+  for (const item of candidateTopics) {
+    const key = item.categoryInfo.categorySlug
+    if (!byCategory.has(key)) byCategory.set(key, [])
+    byCategory.get(key).push(item)
   }
+  const orderedTopics = []
+  let round = 0
+  while (orderedTopics.length < candidateTopics.length) {
+    let added = false
+    for (const list of byCategory.values()) {
+      if (list[round]) { orderedTopics.push(list[round]); added = true }
+    }
+    if (!added) break
+    round++
+  }
+  candidateTopics.splice(0, candidateTopics.length, ...orderedTopics)
 
-  console.log(`🎲 Tópicos disponíveis não-gerados: ${candidateTopics.length}. Selecionando ${postsToGenerate} aleatoriamente...`)
+  console.log(`📅 Tópicos disponíveis não-gerados: ${candidateTopics.length}. Selecionando ${postsToGenerate} em ordem de calendário...`)
 
   let generatedCount = 0
   for (const item of candidateTopics) {

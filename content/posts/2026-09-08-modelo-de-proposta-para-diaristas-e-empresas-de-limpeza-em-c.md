@@ -1,9 +1,10 @@
 ---
 title: "Modelo de Proposta para Diaristas e Empresas de Limpeza em Contratos Mensais"
-description: "Resumo introdutório completo de 2 parágrafos"
+description: "Modelo pronto de proposta mensal para diaristas e empresas de limpeza: o que incluir, como precificar por hora e por contrato e como fechar clientes recorrentes."
 topic: "Modelo de proposta para diaristas e empresas de limpeza em contratos mensais"
 slug: "modelo-de-proposta-para-diaristas-e-empresas-de-limpeza-em-c"
 date: "2026-09-08"
+updatedAt: "2026-12-04"
 category: "Limpeza Pós-Obra e Conservação"
 categorySlug: "limpeza-conservacao"
 image: "https://res.cloudinary.com/dpeaqezkb/image/upload/v1788893939/production/orcei-facil/blog/modelo-de-proposta-para-diaristas-e-empresas-de-limpeza-em-c.jpg"
@@ -24,8 +25,6 @@ faq:
 ---
 
 # Modelo de Proposta para Diaristas e Empresas de Limpeza em Contratos Mensais
-
-**Resumo introdutório completo de 2 parágrafos**
 
 A limpeza é um serviço essencial em qualquer ambiente, seja residencial, comercial ou institucional. Com a crescente demanda por serviços de limpeza, muitas empresas e diaristas estão buscando criar propostas atraentes para atrair novos clientes. No entanto, é fundamental criar um modelo de proposta que atenda às necessidades dos clientes e seja competitivo no mercado. Neste artigo, vamos mostrar como criar um modelo de proposta para diaristas e empresas de limpeza em contratos mensais, incluindo dicas práticas, fatores de preço e valores médios em R$.
 

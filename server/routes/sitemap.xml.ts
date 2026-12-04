@@ -31,13 +31,16 @@ export default defineEventHandler((event) => {
     })
   }
 
+  // Todas as 13 categorias do blog (ver content/topics.json) — antes só 5 estavam aqui
+  const categorySlugs = [
+    'eletrica', 'hidraulica', 'pintura', 'reformas', 'vendas',
+    'climatizacao', 'marcenaria', 'serralheria', 'gesso-drywall',
+    'limpeza-conservacao', 'seguranca-eletronica', 'gestao-financeira',
+    'juridico-contratos'
+  ]
   const staticUrls = [
     { loc: `${siteUrl}/`, priority: '1.0', changefreq: 'daily' },
-    { loc: `${siteUrl}/blog/categoria/eletrica`, priority: '0.8', changefreq: 'weekly' },
-    { loc: `${siteUrl}/blog/categoria/hidraulica`, priority: '0.8', changefreq: 'weekly' },
-    { loc: `${siteUrl}/blog/categoria/pintura`, priority: '0.8', changefreq: 'weekly' },
-    { loc: `${siteUrl}/blog/categoria/reformas`, priority: '0.8', changefreq: 'weekly' },
-    { loc: `${siteUrl}/blog/categoria/vendas`, priority: '0.8', changefreq: 'weekly' }
+    ...categorySlugs.map(slug => ({ loc: `${siteUrl}/blog/categoria/${slug}`, priority: '0.8', changefreq: 'weekly' }))
   ]
 
   const allUrls = [...staticUrls, ...postUrls]

@@ -24,6 +24,16 @@ const { data: doc } = await useAsyncData(`post-${slugParam}`, async () => {
 
 const currentUrl = computed(() => `${siteUrl}/blog/${slugParam}`)
 
+// Posts relacionados: mesma categoria, exceto o atual (antes não havia nenhum)
+const { data: relatedPosts } = await useAsyncData(`related-${slugParam}`, async () => {
+  if (!doc.value) return []
+  const all = await queryCollection('posts').all()
+  return all
+    .filter((p: any) => p.categorySlug === doc.value.categorySlug && p.slug !== slugParam)
+    .sort((a: any, b: any) => (b.date || '').localeCompare(a.date || ''))
+    .slice(0, 3)
+})
+
 // Head Meta Tags & SEO
 if (doc.value) {
   useSeoMeta({
@@ -51,7 +61,9 @@ if (doc.value) {
       'description': doc.value.description,
       'datePublished': doc.value.date,
       'dateModified': doc.value.updatedAt || doc.value.date,
-      'image': doc.value.image ? `${siteUrl}${doc.value.image}` : 'https://orceifacil.com.br/images/landpage-banner.jpg',
+      'image': doc.value.image
+        ? (doc.value.image.startsWith('http') ? doc.value.image : `${siteUrl}${doc.value.image}`)
+        : 'https://orceifacil.com.br/images/landpage-banner.jpg',
       'inLanguage': 'pt-BR',
       'mainEntityOfPage': currentUrl.value,
       'author': {
@@ -229,6 +241,13 @@ if (doc.value) {
         </div>
       </div>
 
+      <!-- Posts Relacionados -->
+      <section v-if="relatedPosts && relatedPosts.length" class="mt-16">
+        <h2 class="text-2xl font-bold text-ink mb-6">Leia também</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <PostCard v-for="rel in relatedPosts" :key="rel.slug" :post="rel" />
+        </div>
+      </section>
     </article>
 
     <!-- Erro 404 local se artigo não for encontrado -->

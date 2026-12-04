@@ -31,7 +31,7 @@ jobs:
           NUXT_PUBLIC_SITE_URL: 'https://blog.orceifacil.com.br'
           MODEL: 'gemini-2.5-flash'
           TIMEZONE: 'America/Sao_Paulo'
-          POSTS_PER_DAY: '5'
+          POSTS_PER_DAY: '1'
           NUXT_CLOUDINARY_CLOUD_NAME: ${{ secrets.NUXT_CLOUDINARY_CLOUD_NAME }}
           CLOUDINARY_NAME: ${{ secrets.CLOUDINARY_NAME }}
           CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY }}
