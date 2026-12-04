@@ -1,9 +1,10 @@
 ---
 title: "Orçamento de Instalação de Câmera de Segurança e Rede de Internet: Guia Completo"
-description: "## Introdução"
+description: "Guia completo para orçar instalação de câmeras de segurança e rede de internet: preço por ponto, equipamentos, mão de obra e tabela de valores de referência."
 topic: "Quanto cobrar por ponto de instalação de câmera de segurança (CFTV) e rede de internet"
 slug: "orcamento-de-instalacao-de-camera-de-seguranca-e-rede-de-int"
 date: "2026-09-11"
+updatedAt: "2026-12-04"
 category: "Segurança Eletrônica e Telecom"
 categorySlug: "seguranca-eletronica"
 image: "https://res.cloudinary.com/dpeaqezkb/image/upload/v1789139269/production/orcei-facil/blog/orcamento-de-instalacao-de-camera-de-seguranca-e-rede-de-int.jpg"
