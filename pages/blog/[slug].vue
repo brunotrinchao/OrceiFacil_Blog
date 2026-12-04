@@ -22,12 +22,19 @@ const { data: doc } = await useAsyncData(`post-${slugParam}`, async () => {
   ) || null
 })
 
+// Post inexistente = 404 de verdade: status HTTP 404 e a página error.vue
+if (!doc.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Artigo não encontrado' })
+}
+
 const currentUrl = computed(() => `${siteUrl}/blog/${slugParam}`)
 
 // Posts relacionados: mesma categoria, exceto o atual (antes não havia nenhum)
 const { data: relatedPosts } = await useAsyncData(`related-${slugParam}`, async () => {
   if (!doc.value) return []
-  const all = await queryCollection('posts').all()
+  const all = await queryCollection('posts')
+    .select('title', 'description', 'slug', 'date', 'category', 'categorySlug', 'image', 'readTime')
+    .all()
   return all
     .filter((p: any) => p.categorySlug === doc.value.categorySlug && p.slug !== slugParam)
     .sort((a: any, b: any) => (b.date || '').localeCompare(a.date || ''))
@@ -163,6 +170,7 @@ if (doc.value) {
           </NuxtLink>
           <span class="text-xs text-ink-muted font-medium">⏱️ {{ doc.readTime }}</span>
           <span class="text-xs text-ink-muted font-medium">• {{ doc.date }}</span>
+          <ViewCounter :slug="slugParam" />
         </div>
 
         <h1 class="text-3xl sm:text-5xl font-black text-ink tracking-tight leading-tight">
@@ -175,9 +183,13 @@ if (doc.value) {
 
         <!-- Imagem de Capa do Artigo -->
         <div v-if="doc.image" class="rounded-2xl overflow-hidden aspect-[16/9] shadow-lg border border-surface-line">
-          <img 
-            :src="doc.image" 
+          <img
+            :src="optimizeImage(doc.image)"
             :alt="doc.title"
+            width="1200"
+            height="675"
+            fetchpriority="high"
+            decoding="async"
             class="w-full h-full object-cover"
           />
         </div>
@@ -205,6 +217,15 @@ if (doc.value) {
       <!-- Corpo do Artigo Markdown -->
       <div class="prose prose-lg max-w-none prose-headings:font-bold prose-a:text-brand hover:prose-a:text-brand-dark leading-relaxed">
         <ContentRenderer :value="doc" />
+      </div>
+
+      <!-- Compartilhar (nativo) -->
+      <div class="my-10 p-6 rounded-2xl bg-surface-soft border border-surface-line flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
+        <div>
+          <h3 class="font-bold text-ink">Gostou? Compartilhe</h3>
+          <p class="text-sm text-ink-muted">Manda para alguém que também precisa precificar melhor os serviços.</p>
+        </div>
+        <ShareButton :title="doc.title" :text="doc.description" :url="currentUrl" />
       </div>
 
       <!-- Banner de Conversão no meio/fim do post -->
@@ -250,11 +271,5 @@ if (doc.value) {
       </section>
     </article>
 
-    <!-- Erro 404 local se artigo não for encontrado -->
-    <div v-else class="max-w-3xl mx-auto px-4 py-20 text-center space-y-6">
-      <h1 class="text-3xl font-bold text-ink">Artigo não encontrado</h1>
-      <p class="text-ink-muted">O artigo solicitado não existe ou foi atualizado.</p>
-      <NuxtLink to="/" class="btn-primary text-sm px-6 py-3">← Voltar para o Blog</NuxtLink>
-    </div>
   </div>
 </template>

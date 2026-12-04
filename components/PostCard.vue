@@ -43,10 +43,13 @@ const postLink = computed(() => {
     <div>
       <!-- Imagem de Capa do Post (se disponível) -->
       <NuxtLink :to="postLink" class="block mb-4 rounded-xl overflow-hidden aspect-[16/9] bg-surface-soft border border-surface-line/50 relative">
-        <img 
-          v-if="post.image" 
-          :src="post.image" 
+        <img
+          v-if="post.image"
+          :src="optimizeImage(post.image)"
           :alt="post.title"
+          width="1200"
+          height="675"
+          decoding="async"
           class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
         />

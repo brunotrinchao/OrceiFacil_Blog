@@ -7,6 +7,7 @@ const categoriaSlug = route.params.categoria as string
 
 const { data: posts } = await useAsyncData(`category-${categoriaSlug}`, () =>
   queryCollection('posts')
+    .select('title', 'description', 'slug', 'date', 'category', 'categorySlug', 'image', 'readTime')
     .where('categorySlug', '=', categoriaSlug)
     .order('date', 'DESC')
     .all()
