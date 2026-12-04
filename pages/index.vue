@@ -10,9 +10,23 @@ const { data: posts } = await useAsyncData('all-posts', () =>
     .all()
 )
 
-// Destaque (último post)
-const featuredPost = computed(() => posts.value && posts.value.length > 0 ? posts.value[0] : null)
-const regularPosts = computed(() => posts.value && posts.value.length > 1 ? posts.value.slice(1) : [])
+// Paginação: antes a home carregava os 43 posts de uma vez; com 180 novos
+// posts isso ficaria pesado. 12 por página, via ?page=N.
+const perPage = 12
+const currentPage = computed(() => {
+  const n = parseInt((route.query.page as string) || '1', 10)
+  return Number.isFinite(n) && n > 0 ? n : 1
+})
+const totalPages = computed(() => posts.value ? Math.max(1, Math.ceil(posts.value.length / perPage)) : 1)
+const pagePosts = computed(() => {
+  if (!posts.value) return []
+  const start = (currentPage.value - 1) * perPage
+  return posts.value.slice(start, start + perPage)
+})
+
+// Destaque (primeiro post) só na página 1; nas demais, todos são cards
+const featuredPost = computed(() => currentPage.value === 1 && pagePosts.value.length > 0 ? pagePosts.value[0] : null)
+const regularPosts = computed(() => featuredPost.value ? pagePosts.value.slice(1) : pagePosts.value)
 
 // Categorias derivadas dos posts — chips navegam para a página de artigos da categoria
 const categories = computed(() => {
@@ -181,19 +195,16 @@ useHead({
             </div>
           </div>
 
-          <!-- Banner Visual Destaque -->
-          <div class="rounded-2xl bg-gradient-to-br from-brand-soft via-surface-soft to-white p-8 border border-brand/20 text-center space-y-4">
-            <div class="w-16 h-16 rounded-2xl bg-brand text-white font-bold text-2xl flex items-center justify-center mx-auto shadow-lg shadow-brand/30">
-              ⚡
-            </div>
-            <h3 class="font-bold text-xl text-ink">Orçamentos Rápidos & Impecáveis</h3>
-            <p class="text-xs text-ink-muted leading-relaxed">
-              Use a Inteligência Artificial do Orcei Fácil para organizar valores, materiais e contrato em menos de 2 minutos.
-            </p>
-            <a href="https://orceifacil.com.br" target="_blank" rel="noopener" class="btn-secondary w-full text-xs py-2.5">
-              Experimentar Grátis
-            </a>
-          </div>
+          <!-- Capa do Artigo em Destaque (antes era um box de CTA sem imagem) -->
+          <NuxtLink :to="getPostLink(featuredPost)" class="block rounded-2xl overflow-hidden aspect-[16/9] shadow-lg border border-surface-line group">
+            <img
+              v-if="featuredPost.image"
+              :src="featuredPost.image"
+              :alt="featuredPost.title"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            />
+            <div v-else class="w-full h-full bg-gradient-to-br from-brand-soft via-surface-soft to-white flex items-center justify-center text-brand font-bold text-4xl">⚡</div>
+          </NuxtLink>
         </div>
       </div>
 
@@ -215,6 +226,21 @@ useHead({
           <p class="text-ink-muted text-lg">Carregando artigos do blog...</p>
         </div>
       </div>
+
+      <!-- Paginação -->
+      <nav v-if="totalPages > 1" class="mt-12 flex items-center justify-center gap-2" aria-label="Paginação">
+        <NuxtLink
+          v-if="currentPage > 1"
+          :to="{ path: '/', query: { page: currentPage - 1 } }"
+          class="px-4 py-2 rounded-full text-sm font-semibold border bg-white text-ink-muted border-surface-line hover:border-brand/40 hover:text-brand"
+        >← Anterior</NuxtLink>
+        <span class="text-sm text-ink-muted font-medium px-2">Página {{ currentPage }} de {{ totalPages }}</span>
+        <NuxtLink
+          v-if="currentPage < totalPages"
+          :to="{ path: '/', query: { page: currentPage + 1 } }"
+          class="px-4 py-2 rounded-full text-sm font-semibold border bg-white text-ink-muted border-surface-line hover:border-brand/40 hover:text-brand"
+        >Próxima →</NuxtLink>
+      </nav>
 
       <!-- Banner de Conversão do Blog -->
       <CtaBanner />
