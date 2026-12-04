@@ -7,6 +7,7 @@ const tagSlug = route.params.tag as string
 
 const { data: posts } = await useAsyncData(`tag-${tagSlug}`, () =>
   queryCollection('posts')
+    .select('title', 'description', 'slug', 'date', 'category', 'categorySlug', 'image', 'readTime', 'tags')
     .order('date', 'DESC')
     .all()
 )
