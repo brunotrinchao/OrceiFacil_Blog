@@ -22,6 +22,11 @@ const { data: doc } = await useAsyncData(`post-${slugParam}`, async () => {
   ) || null
 })
 
+// Post inexistente = 404 de verdade: status HTTP 404 e a página error.vue
+if (!doc.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Artigo não encontrado' })
+}
+
 const currentUrl = computed(() => `${siteUrl}/blog/${slugParam}`)
 
 // Posts relacionados: mesma categoria, exceto o atual (antes não havia nenhum)
@@ -266,11 +271,5 @@ if (doc.value) {
       </section>
     </article>
 
-    <!-- Erro 404 local se artigo não for encontrado -->
-    <div v-else class="max-w-3xl mx-auto px-4 py-20 text-center space-y-6">
-      <h1 class="text-3xl font-bold text-ink">Artigo não encontrado</h1>
-      <p class="text-ink-muted">O artigo solicitado não existe ou foi atualizado.</p>
-      <NuxtLink to="/" class="btn-primary text-sm px-6 py-3">← Voltar para o Blog</NuxtLink>
-    </div>
   </div>
 </template>
