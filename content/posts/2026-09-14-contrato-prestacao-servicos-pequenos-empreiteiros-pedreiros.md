@@ -4,6 +4,7 @@ description: "Garanta seus direitos e evite dores de cabeça! Aprenda a elaborar
 topic: "Contrato de prestação de serviços para pequenos empreiteiros e pedreiros"
 slug: "contrato-prestacao-servicos-pequenos-empreiteiros-pedreiros"
 date: "2026-09-14"
+updatedAt: "2026-12-04"
 category: "Reformas e Obras"
 categorySlug: "reformas"
 image: "https://orceifacil.com.br/images/landpage-banner.jpg"
@@ -88,7 +89,7 @@ Este é um ponto crítico. O contrato deve especificar o valor total dos serviç
 *   **Cronograma de pagamentos:** '30% (R$ 2.550,00) na assinatura do contrato, 40% (R$ 3.400,00) na conclusão da etapa de alvenaria e 30% (R$ 2.550,00) na entrega final da obra.'
 *   **Multas por atraso:** 'Em caso de atraso no pagamento de qualquer parcela, será aplicada multa de 2% (dois por cento) sobre o valor devido, acrescida de juros de 1% (um por cento) ao mês.'
 
-Para aprender a precificar corretamente seus serviços e evitar prejuízos, confira nosso artigo sobre [Orçamento de Limpeza Pós-Obra: Como Calcular Valor por Metro Quadrado](/blog/orcamento-de-limpeza-pos-obra-como-calcular-valor-por-metro-quadrado). Embora seja sobre limpeza, os princípios de precificação por metro quadrado são aplicáveis a muitos serviços de obras.
+Para aprender a precificar corretamente seus serviços e evitar prejuízos, confira nosso artigo sobre [Orçamento de Limpeza Pós-Obra: Como Calcular Valor por Metro Quadrado](/blog/orcamento-de-limpeza-pos-obra-como-calcular-valor-por-metro-). Embora seja sobre limpeza, os princípios de precificação por metro quadrado são aplicáveis a muitos serviços de obras.
 
 ### 5. Materiais e Responsabilidades
 
