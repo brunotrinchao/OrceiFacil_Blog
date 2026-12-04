@@ -35,7 +35,24 @@ export function validatePost(postData, existingSlugs = []) {
     }
   }
 
-  // 5. Contagem de palavras no conteúdo (1000 a 2200 palavras)
+  // 3b. Descrição não pode ser placeholder do gerador (foi o que quebrou 3 posts no ar em set/2026)
+  if (postData.description) {
+    const desc = postData.description.trim()
+    if (/^#{1,3}\s/.test(desc) || /resumo introdutório/i.test(desc) || /^introdução$/i.test(desc)) {
+      errors.push(`Descrição é um placeholder do gerador, não um resumo real: "${desc.slice(0, 60)}"`)
+    }
+  }
+
+  // 5b. Corpo não pode começar com placeholder do prompt do fallback
+  if (postData.content && /\*\*Resumo introdutório completo de 2 parágrafos\*\*/.test(postData.content)) {
+    errors.push('Conteúdo contém placeholder do gerador ("Resumo introdutório completo de 2 parágrafos")')
+  }
+
+  // 5c. Afirmações numéricas de conversão precisam de fonte — o validador não verifica a fonte,
+  // mas barra o padrão que já foi publicado sem ela ("3x mais vendas")
+  if (postData.title && /\b\d+x\b/i.test(postData.title)) {
+    errors.push(`Título traz afirmação numérica sem fonte citada ("${postData.title}"). Remova o multiplicador ou cite a fonte no corpo.`)
+  }
   if (postData.content) {
     const words = postData.content.trim().split(/\s+/).length
     if (words < 800) {
