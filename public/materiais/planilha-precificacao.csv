@@ -1,0 +1,14 @@
+Item;Quantidade;Unidade;Custo unitário (R$);Custo total (R$);Observação
+Visita técnica e diagnóstico;1;serviço;80,00;80,00;Exemplo — ajuste para a sua região
+Mão de obra — instalação por ponto;4;pontos;60,00;240,00;Sua hora x horas estimadas
+Materiais (cabo, disjuntor, DR, DPS);1;kit;150,00;150,00;Com nota fiscal
+Deslocamento;1;visita;40,00;40,00;Combustível + tempo de trajeto
+Taxas e maquininha;1;serviço;30,00;30,00;Se o cliente pagar no cartão
+Desgaste de ferramentas;1;serviço;20,00;20,00;Não esqueça deste custo
+;;;;;
+CUSTO TOTAL;;;;560,00;Some todos os custos acima
+MARGEM DE LUCRO DESEJADA (%);;;;30;Sobre o preço final, não sobre o custo
+PREÇO SUGERIDO;;;;800,00;Custo total dividido por (1 - margem)
+LUCRO;;;;240,00;Preço sugerido menos custo total
+;;;;;
+COMO USAR;;;;;1) Troque os exemplos pelos seus números. 2) Confira o checklist no pack de modelos. 3) Gere a proposta no Orcei Fácil.
