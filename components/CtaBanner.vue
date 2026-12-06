@@ -1,25 +1,25 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { appLink } from '~/utils/appLinks'
+import { siteLink } from '~/utils/appLinks'
 
 const props = defineProps<{
   title?: string
   subtitle?: string
   buttonText?: string
-  /** Permite sobrescrever o destino (ex.: testes). O padrão é o app com UTM. */
+  /** Permite sobrescrever o destino (ex.: testes). O padrão é a página principal com UTM. */
   href?: string
 }>()
 
 const route = useRoute()
 
 // CTA global do blog: aparece no fim de todo post e no fim da home.
-// O destino é o app (onde já existe cobrança por créditos), com UTM para
-// medir cliques por origem — antes apontava para o site institucional sem
-// nenhum parâmetro de medição.
+// O destino é a página principal (que explica o produto e o 1º orçamento
+// grátis), com UTM para medir cliques por origem — antes apontava para o
+// app (tela de login) e, antes disso, para o site sem nenhum parâmetro.
 const ctaHref = computed(() => {
   if (props.href) return props.href
   const isPost = route.path.startsWith('/blog/')
-  return appLink(isPost ? 'post-banner' : 'home-banner', isPost ? 'post-fim' : 'home-fim')
+  return siteLink(isPost ? 'post-banner' : 'home-banner', isPost ? 'post-fim' : 'home-fim')
 })
 </script>
 

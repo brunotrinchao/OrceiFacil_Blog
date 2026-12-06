@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { appLink } from '~/utils/appLinks'
+import { siteLink } from '~/utils/appLinks'
 
 const config = useRuntimeConfig()
 const siteUrl = config.public.siteUrl || 'https://blog.orceifacil.com.br'
@@ -145,7 +145,7 @@ useHead({
           </p>
 
           <div class="pt-2 mt-auto">
-            <a :href="appLink('calculadora-quanto-cobrar', 'resultado')" target="_blank" rel="noopener" class="btn-primary w-full text-center text-sm">
+            <a :href="siteLink('calculadora-quanto-cobrar', 'resultado')" target="_blank" rel="noopener" class="btn-primary w-full text-center text-sm">
               Gerar este orçamento com IA →
             </a>
             <p class="text-xs text-slate-400 text-center mt-3">

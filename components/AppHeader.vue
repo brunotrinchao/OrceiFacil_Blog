@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { appLink } from '~/utils/appLinks'
+import { siteLink } from '~/utils/appLinks'
 
 const isMobileMenuOpen = ref(false)
 </script>
@@ -26,7 +26,7 @@ const isMobileMenuOpen = ref(false)
         <!-- CTA Principal -->
         <div class="hidden sm:flex items-center space-x-4">
           <a
-            :href="appLink('header', 'header-desktop')"
+            :href="siteLink('header', 'header-desktop')"
             target="_blank"
             rel="noopener"
             class="btn-primary text-sm font-semibold py-2.5 px-5"
@@ -78,7 +78,7 @@ const isMobileMenuOpen = ref(false)
       </NuxtLink>
       <div class="pt-4 border-t border-surface-line">
         <a
-          :href="appLink('header', 'header-mobile')"
+          :href="siteLink('header', 'header-mobile')"
           target="_blank"
           rel="noopener"
           class="btn-primary w-full text-center text-sm"
