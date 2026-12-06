@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { appLink } from '~/utils/appLinks'
+import { siteLink } from '~/utils/appLinks'
 </script>
 
 <template>
@@ -17,7 +17,7 @@ import { appLink } from '~/utils/appLinks'
             Software de orçamento online com inteligência artificial para prestadores de serviços, freelancers e profissionais autônomos.
           </p>
           <a
-            :href="appLink('footer', 'footer-sobre')"
+            :href="siteLink('footer', 'footer-sobre')"
             target="_blank"
             rel="noopener"
             class="inline-flex items-center text-xs font-semibold text-brand hover:underline gap-1"
@@ -50,10 +50,10 @@ import { appLink } from '~/utils/appLinks'
         <div>
           <h4 class="font-semibold text-sm tracking-wider uppercase text-slate-300 mb-4">Plataforma Orcei Fácil</h4>
           <ul class="space-y-2.5 text-sm text-slate-400">
-            <li><a :href="appLink('footer', 'footer-ferramentas')" target="_blank" rel="noopener" class="hover:text-white transition-colors">Gerador de Orçamento com IA</a></li>
+            <li><a :href="siteLink('footer', 'footer-ferramentas')" target="_blank" rel="noopener" class="hover:text-white transition-colors">Gerador de Orçamento com IA</a></li>
             <li><NuxtLink to="/ferramentas/" class="hover:text-white transition-colors">Calculadoras grátis de precificação</NuxtLink></li>
             <li><NuxtLink to="/materiais/pack-modelos-orcamento/" class="hover:text-white transition-colors">Pack de modelos de orçamento</NuxtLink></li>
-            <li><a href="https://orceifacil.com.br/planos" target="_blank" rel="noopener" class="hover:text-white transition-colors">Planos & Preços</a></li>
+            <li><a :href="siteLink('footer', 'footer-planos', '/planos')" target="_blank" rel="noopener" class="hover:text-white transition-colors">Planos & Preços</a></li>
             <li><a href="https://orceifacil.com.br/privacy" target="_blank" rel="noopener" class="hover:text-white transition-colors">Política de Privacidade</a></li>
             <li><a href="https://orceifacil.com.br/terms" target="_blank" rel="noopener" class="hover:text-white transition-colors">Termos de Uso</a></li>
           </ul>
@@ -66,7 +66,7 @@ import { appLink } from '~/utils/appLinks'
             Monte orçamentos em 2 minutos com nossa IA e impressione seus clientes.
           </p>
           <a
-            :href="appLink('footer', 'footer-cta')"
+            :href="siteLink('footer', 'footer-cta')"
             target="_blank"
             rel="noopener"
             class="btn-primary w-full text-center text-xs py-2.5 px-4"
