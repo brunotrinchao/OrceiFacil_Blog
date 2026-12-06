@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
+import { appLink } from '~/utils/appLinks'
 
 const isMobileMenuOpen = ref(false)
 </script>
@@ -8,7 +9,7 @@ const isMobileMenuOpen = ref(false)
   <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-surface-line transition-all duration-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 sm:h-20">
-        
+
         <!-- Logo Orcei Fácil -->
         <NuxtLink to="/" class="flex items-center gap-2.5 group">
           <AppLogo size="md" />
@@ -18,12 +19,14 @@ const isMobileMenuOpen = ref(false)
         <!-- Navegação Desktop -->
         <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-ink-muted">
           <NuxtLink to="/" class="hover:text-brand transition-colors">Início</NuxtLink>
+          <NuxtLink to="/ferramentas/" class="hover:text-brand transition-colors">Ferramentas grátis</NuxtLink>
+          <NuxtLink to="/materiais/pack-modelos-orcamento/" class="hover:text-brand transition-colors">Modelos de orçamento</NuxtLink>
         </nav>
 
         <!-- CTA Principal -->
         <div class="hidden sm:flex items-center space-x-4">
-          <a 
-            href="https://orceifacil.com.br" 
+          <a
+            :href="appLink('header', 'header-desktop')"
             target="_blank"
             rel="noopener"
             class="btn-primary text-sm font-semibold py-2.5 px-5"
@@ -34,9 +37,9 @@ const isMobileMenuOpen = ref(false)
 
         <!-- Botão Menu Mobile -->
         <div class="flex md:hidden">
-          <button 
-            @click="isMobileMenuOpen = !isMobileMenuOpen" 
-            type="button" 
+          <button
+            @click="isMobileMenuOpen = !isMobileMenuOpen"
+            type="button"
             class="p-2 rounded-lg text-ink-muted hover:text-brand hover:bg-surface-soft focus:outline-none"
             aria-label="Abrir Menu"
           >
@@ -59,9 +62,23 @@ const isMobileMenuOpen = ref(false)
       >
         Início
       </NuxtLink>
+      <NuxtLink
+        to="/ferramentas/"
+        @click="isMobileMenuOpen = false"
+        class="block py-2 text-base font-medium text-ink hover:text-brand"
+      >
+        Ferramentas grátis
+      </NuxtLink>
+      <NuxtLink
+        to="/materiais/pack-modelos-orcamento/"
+        @click="isMobileMenuOpen = false"
+        class="block py-2 text-base font-medium text-ink hover:text-brand"
+      >
+        Modelos de orçamento
+      </NuxtLink>
       <div class="pt-4 border-t border-surface-line">
-        <a 
-          href="https://orceifacil.com.br" 
+        <a
+          :href="appLink('header', 'header-mobile')"
           target="_blank"
           rel="noopener"
           class="btn-primary w-full text-center text-sm"
