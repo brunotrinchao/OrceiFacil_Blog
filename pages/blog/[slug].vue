@@ -29,6 +29,44 @@ if (!doc.value) {
 
 const currentUrl = computed(() => `${siteUrl}/blog/${slugParam}`)
 
+// Normaliza a imagem de capa para JPEG antes de emitir as meta tags:
+// o pipeline de cartões do X (Twitter) falha na prática com WebP — o
+// Unsplash `auto=format` negocia WebP com o crawler — e o Cloudinary
+// sem transformação devolve o formato original. Forçar JPEG garante
+// que o cartão do post carregue a imagem.
+function normalizeOgImage(raw: string | undefined): string {
+  const fallback = 'https://orceifacil.com.br/images/landpage-banner.jpg'
+  let url = raw || fallback
+  if (!url.startsWith('http')) {
+    url = `${siteUrl}${url.startsWith('/') ? '' : '/'}${url}`
+  }
+  if (url.includes('images.unsplash.com')) {
+    // `auto=format` negocia WebP/AVIF com o crawler; força JPEG
+    if (url.includes('auto=format')) url = url.replace('auto=format', 'fm=jpg')
+    else if (url.includes('fm=webp')) url = url.replace('fm=webp', 'fm=jpg')
+    else if (url.includes('fm=avif')) url = url.replace('fm=avif', 'fm=jpg')
+    else url += (url.includes('?') ? '&' : '?') + 'fm=jpg'
+  } else if (url.includes('res.cloudinary.com')) {
+    url = withCloudinaryJpg(url)
+  }
+  return url
+}
+
+// Insere a transformação f_jpg no path do Cloudinary, preservando
+// transformações existentes (ex.: /image/upload/f_auto,q_auto/v123/...).
+function withCloudinaryJpg(url: string): string {
+  if (url.includes('f_jpg')) return url
+  const m = url.match(/^(https:\/\/res\.cloudinary\.com\/[^/]+\/image\/upload\/)(.+)$/)
+  if (!m) return url
+  const rest = m[2]
+  const firstSeg = rest.split('/')[0]
+  const looksLikeTransform = firstSeg.includes(',') || /^(f_|w_|h_|q_|c_|a_|dpr_|fl_|g_|e_|o_|t_)/.test(firstSeg)
+  if (looksLikeTransform) return `${m[1]}f_jpg,${rest}`
+  return `${m[1]}f_jpg,q_auto/${rest}`
+}
+
+const ogImage = computed(() => normalizeOgImage(doc.value?.image))
+
 // Posts relacionados: mesma categoria, exceto o atual (antes não havia nenhum)
 const { data: relatedPosts } = await useAsyncData(`related-${slugParam}`, async () => {
   if (!doc.value) return []
@@ -48,7 +86,10 @@ if (doc.value) {
     ogTitle: doc.value.title,
     description: doc.value.description,
     ogDescription: doc.value.description,
-    ogImage: doc.value.image || 'https://orceifacil.com.br/images/landpage-banner.jpg',
+    ogImage: ogImage.value,
+    ogImageWidth: 1200,
+    ogImageHeight: 675,
+    ogImageType: 'image/jpeg',
     ogUrl: currentUrl.value,
     ogType: 'article',
     articlePublishedTime: doc.value.date,
@@ -56,7 +97,10 @@ if (doc.value) {
     articleSection: doc.value.category,
     articleTag: doc.value.tags,
     ogLocale: 'pt_BR',
-    twitterCard: 'summary_large_image'
+    twitterCard: 'summary_large_image',
+    twitterTitle: doc.value.title,
+    twitterDescription: doc.value.description,
+    twitterImage: ogImage.value
   })
 
   // Schema JSON-LD Completo
@@ -68,9 +112,7 @@ if (doc.value) {
       'description': doc.value.description,
       'datePublished': doc.value.date,
       'dateModified': doc.value.updatedAt || doc.value.date,
-      'image': doc.value.image
-        ? (doc.value.image.startsWith('http') ? doc.value.image : `${siteUrl}${doc.value.image}`)
-        : 'https://orceifacil.com.br/images/landpage-banner.jpg',
+      'image': ogImage.value,
       'inLanguage': 'pt-BR',
       'mainEntityOfPage': currentUrl.value,
       'author': {
