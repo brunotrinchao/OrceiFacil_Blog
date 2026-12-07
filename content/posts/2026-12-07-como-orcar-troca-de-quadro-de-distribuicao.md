@@ -6,7 +6,7 @@ slug: "como-orcar-troca-de-quadro-de-distribuicao"
 date: "2026-12-07"
 category: "Serviços Elétricos"
 categorySlug: "eletrica"
-image: "https://res.cloudinary.com/dpeaqezkb/image/upload/v1796650620/production/orcei-facil/blog/como-orcar-troca-de-quadro-de-distribuicao.jpg"
+image: "https://res.cloudinary.com/dpeaqezkb/image/upload/f_jpg,q_auto/v1796650620/production/orcei-facil/blog/como-orcar-troca-de-quadro-de-distribuicao.jpg"
 tags: ["Serviços Elétricos","Orçamento","Eletricista","Quadro de Distribuição","Dimensionamento"]
 keywords: ["troca de quadro de distribuicao","orcamento eletricista","dimensionamento eletrico","quadro de disjuntores"]
 readTime: "6 min de leitura"

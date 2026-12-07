@@ -6,7 +6,7 @@ slug: "quanto-cobrar-por-instalacao-de-tomada-usb-e-carregador-veicular"
 date: "2026-12-06"
 category: "Serviços Elétricos"
 categorySlug: "eletrica"
-image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&h=675&q=80"
+image: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?fm=jpg&fit=crop&w=1200&h=675&q=80"
 tags: ["Tomada USB", "Carregador Veicular", "Instalação Elétrica", "Precificação", "Eletricista", "Orçamento", "Carro Elétrico", "Serviços Elétricos"]
 keywords: ["quanto cobrar instalação tomada USB", "preço instalação carregador veicular", "orçamento eletricista 2027", "instalar wallbox preço", "tomada USB preço mão de obra", "carregador carro elétrico residencial"]
 readTime: "5 min de leitura"
