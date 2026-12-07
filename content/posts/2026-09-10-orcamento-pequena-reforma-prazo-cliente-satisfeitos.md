@@ -180,3 +180,11 @@ Elaborar um orçamento de pequena reforma sem estourar o prazo do cliente não �
 Lembre-se: um cliente satisfeito é a melhor propaganda para o seu trabalho. Invista tempo na fase de orçamento e planejamento, e colha os frutos de reformas bem-sucedidas e relacionamentos duradouros.
 
 **Não deixe que a complexidade dos orçamentos atrapalhe suas reformas. Use o OrceiFácil para criar propostas claras, rápidas e profissionais que encantam seus clientes e garantem seus prazos. Experimente agora: [https://orceifacil.com.br](https://orceifacil.com.br)**
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

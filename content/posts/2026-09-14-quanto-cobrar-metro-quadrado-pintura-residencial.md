@@ -131,3 +131,11 @@ Precificar a pintura por metro quadrado é uma arte que combina conhecimento té
 Lembre-se: um orçamento bem feito é o cartão de visitas do seu serviço. Ele demonstra seu profissionalismo e a seriedade com que você trata cada projeto, grande ou pequeno. Invista tempo para elaborar propostas detalhadas e utilize ferramentas que otimizem esse processo.
 
 **CTA 2:** Não perca mais tempo com planilhas complicadas e orçamentos manuais. O OrceiFácil é a solução ideal para pintores que buscam eficiência, profissionalismo e mais tempo para o que realmente importa: pintar! Clique aqui e experimente gratuitamente! [https://orceifacil.com.br]
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

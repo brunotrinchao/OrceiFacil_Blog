@@ -195,3 +195,11 @@ O WhatsApp é, sem dúvida, um canal de vendas indispensável para prestadores d
 Lembre-se: um orçamento bem elaborado e profissional via WhatsApp não é apenas um papel com números; é uma ferramenta de vendas que reflete a qualidade do seu trabalho e o cuidado que você tem com seus clientes. Invista tempo e estratégia nesse processo, e veja seu negócio prosperar.
 
 Transforme seus orçamentos em vendas e pare de perder clientes para a concorrência! Crie, envie e gerencie propostas de forma eficiente e profissional com o [OrceiFácil](https://orceifacil.com.br). Com ele, você terá templates prontos, controle de status e muito mais para escalar seu negócio. [Conheça o OrceiFácil hoje!](https://orceifacil.com.br) e dê um salto na sua gestão de propostas!
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

@@ -129,3 +129,11 @@ Não perca tempo com planilhas e cálculos manuais. Com o OrceiFácil, você cri
 **Conclusão**
 
 Precificar a instalação de louças e metais sanitários vai muito além de 'chutar um valor'. É um processo estratégico que envolve o conhecimento dos seus custos, a análise do mercado e a valorização do seu trabalho. Ao seguir as dicas e métodos apresentados neste guia, você estará mais preparado para definir preços justos, atrair mais clientes e garantir a sustentabilidade e o crescimento da sua empresa no competitivo mercado de serviços hidráulicos.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

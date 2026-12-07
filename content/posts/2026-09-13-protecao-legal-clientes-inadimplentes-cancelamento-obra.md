@@ -136,3 +136,11 @@ Não deixe a burocracia atrapalhar seus projetos. Use o Orcei Fácil para criar 
 Proteger-se legalmente contra clientes inadimplentes ou que cancelam no meio da obra é investir na saúde financeira e na longevidade do seu negócio. Um contrato bem elaborado, medidas preventivas e uma postura proativa na gestão de riscos são seus maiores aliados. Ao seguir as orientações deste guia, você estará mais preparado para enfrentar esses desafios e garantir que seu trabalho seja devidamente valorizado e pago.
 
 Lembre-se: a prevenção é sempre o melhor remédio. Não espere o problema acontecer para buscar soluções. Construa um negócio sólido e protegido desde o início. Visite [https://orceifacil.com.br](https://orceifacil.com.br) e descubra como otimizar sua gestão e proteger seu negócio!
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

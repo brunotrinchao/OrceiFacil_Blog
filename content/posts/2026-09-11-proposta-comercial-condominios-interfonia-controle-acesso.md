@@ -204,3 +204,11 @@ Elaborar uma proposta comercial eficaz para troca de interfonia e controle de ac
 Ao seguir as dicas deste guia, você estará apto a criar propostas que não só atendem às expectativas, mas as superam, solidificando sua posição como um parceiro de segurança confiável para condomínios no Brasil. Lembre-se: uma proposta bem feita é o primeiro passo para um relacionamento duradouro e bem-sucedido.
 
 Não deixe a burocracia atrapalhar seus negócios. [Experimente o Orcei Fácil e revolucione a gestão de suas propostas e orçamentos!](https://orceifacil.com.br)
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

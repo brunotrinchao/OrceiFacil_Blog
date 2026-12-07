@@ -170,3 +170,11 @@ Para garantir que você não esqueça de nada importante, siga este checklist:
 Orçar sanca iluminada e cortineiro de gesso sem errar na metragem linear não é apenas uma questão de matemática, é uma questão de profissionalismo e sustentabilidade para o seu negócio. A precisão nas medidas e a clareza nos custos são pilares que constroem a confiança do cliente e asseguram a sua lucratividade. Invista tempo para dominar essa habilidade e veja seus projetos de gesso e drywall ganharem destaque no mercado.
 
 **CTA 2:** Não perca mais tempo com orçamentos manuais complexos e suscetíveis a erros! Otimize seu negócio de gesso e drywall, crie orçamentos profissionais em minutos e tenha controle total de suas finanças. Visite o Orcei Fácil e eleve seu padrão de serviço: [https://orceifacil.com.br](https://orceifacil.com.br).
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

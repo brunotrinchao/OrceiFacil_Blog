@@ -89,3 +89,11 @@ Por fim, registre tudo: fotos do antes e do depois, testes realizados e a assina
 ## Conclusão
 
 Tomada USB e carregador veicular são serviços de demanda crescente, mas só dão lucro para quem precifica com método. Visite o local, discrimine materiais e mão de obra, cobre a visita técnica e apresente uma proposta profissional com validade. Com as faixas de referência deste artigo e um orçamento bem montado, você fecha mais serviços sem trabalhar de graça — e o cliente recebe um trabalho que ele entende, confia e recomenda.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

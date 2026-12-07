@@ -159,3 +159,11 @@ A reforma elétrica de um apartamento é um investimento essencial na segurança
 Não arrisque a segurança da sua família e do seu patrimônio com gambiarras ou profissionais desqualificados. Invista no que há de melhor para a sua reforma elétrica e durma tranquilo sabendo que tudo está conforme as normas.
 
 Precisa de uma ferramenta que simplifique todo o processo de orçamento e gestão de serviços? Conheça o [Orcei Fácil](https://orceifacil.com.br) e descubra como podemos impulsionar o seu negócio de prestação de serviços.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

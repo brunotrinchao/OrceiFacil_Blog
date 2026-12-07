@@ -170,3 +170,11 @@ O contrato de prestação de serviços é mais do que um pedaço de papel; é um
 Proteger seu trabalho e sua reputação é fundamental. Com o OrceiFácil, você organiza seus orçamentos, projetos e clientes de forma intuitiva, facilitando a criação de contratos e a gestão de suas obras.
 
 **Comece hoje mesmo a construir um futuro mais seguro para sua empresa. Acesse https://orceifacil.com.br e experimente a diferença de ter uma gestão profissional ao seu lado!**
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).

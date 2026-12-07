@@ -150,3 +150,11 @@ Precificar serviços de montagem e desmontagem de móveis é uma arte que combin
 Lembre-se que profissionalismo, clareza e um bom atendimento são tão importantes quanto o preço final. Invista em você, em suas ferramentas e na forma como você apresenta seu trabalho. Com as estratégias certas e o apoio de ferramentas de gestão, você estará no caminho certo para o sucesso.
 
 **Não deixe seus orçamentos ao acaso. Profissionalize seu negócio com o Orcei Fácil. Acesse https://orceifacil.com.br e transforme a maneira como você precifica e vende seus serviços!**
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
