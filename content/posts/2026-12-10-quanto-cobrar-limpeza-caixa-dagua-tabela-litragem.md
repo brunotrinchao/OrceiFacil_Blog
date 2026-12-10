@@ -82,3 +82,11 @@ Além disso, diversificar os serviços oferecidos no mesmo cliente aumenta o seu
 Precificar corretamente a limpeza de caixas d'água garante a saúde financeira da sua prestadora de serviços e valoriza o seu trabalho técnico. Utilize a tabela por litragem apresentada como base, ajuste conforme a realidade da sua região e leve sempre em conta os custos invisíveis, como deslocamento e EPIs.
 
 Pronto para profissionalizar a sua empresa e criar propostas comerciais impecáveis em poucos cliques? Acesse agora mesmo a [Orce Fácil](https://orceifacil.com.br) e comece a emitir orçamentos que convertem mais clientes!
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
