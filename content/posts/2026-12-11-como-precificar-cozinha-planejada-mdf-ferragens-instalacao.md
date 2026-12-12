@@ -86,3 +86,11 @@ Se você opera como MEI e está pensando em expandir suas operações, vale a pe
 Precificar cozinhas planejadas exige disciplina e método. Ao dominar o cálculo de chapas de MDF, contabilizar rigorosamente as ferragens e valorizar o seu tempo de instalação, sua marcenaria deixa de competir apenas por preço e passa a competir por valor e qualidade.
 
 Quer otimizar o seu tempo e enviar propostas comerciais impecáveis direto pelo celular ou computador? Acesse agora mesmo o [Orcei Fácil](https://orceifacil.com.br) e descubra como simplificar a gestão financeira da sua marcenaria.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
