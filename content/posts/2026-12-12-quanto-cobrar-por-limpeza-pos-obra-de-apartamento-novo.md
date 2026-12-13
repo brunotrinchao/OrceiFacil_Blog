@@ -80,3 +80,11 @@ Aqui estão algumas dicas comerciais para fechar mais vendas:
 A limpeza pós-obra de apartamento novo é um serviço essencial para garantir que o apartamento esteja pronto para uso. Ao criar um orçamento profissional para este serviço, é fundamental considerar os fatores mencionados anteriormente. Além disso, é importante incluir no orçamento os serviços adicionais que o cliente pode exigir e os equipamentos e materiais necessários para a limpeza.
 
 Para criar orçamentos profissionais e fechar mais vendas, acesse [https://orceifacil.com.br](https://orceifacil.com.br).
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
