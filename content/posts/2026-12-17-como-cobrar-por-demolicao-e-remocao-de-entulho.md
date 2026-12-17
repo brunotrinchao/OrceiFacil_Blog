@@ -88,3 +88,11 @@ Para entender melhor quais garantias você realmente é obrigado por lei a ofere
 Cobrar bem por serviços de demolição e remoção de entulho exige método, visão logística e rigores matemáticos. Ao contabilizar cada caçamba, cada hora de trabalho e os custos indiretos, você protege sua empresa contra o prejuízo e garante um crescimento saudável e lucrativo.
 
 Quer elevar o nível da sua prestação de serviços e fechar mais contratos com rapidez e segurança? Visite [Orce Fácil](https://orceifacil.com.br) e descubra ferramentas criadas sob medida para pequenas empresas e autônomos.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
