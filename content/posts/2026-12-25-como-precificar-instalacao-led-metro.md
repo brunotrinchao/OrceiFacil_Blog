@@ -104,3 +104,11 @@ Um orçamento bem apresentado transmite profissionalismo e justifica o seu preç
 ## Conclusão
 
 Precificar a instalação de LED por metro ou por unidade exige que você conheça seus custos operacionais e o tempo real dedicado a cada detalhe do acabamento. Cobrar um preço justo valoriza a sua profissão e garante que você entregue um serviço de excelência, sem prejuízos. Utilize ferramentas digitais para emitir suas propostas com agilidade e destaque-se no mercado de prestação de serviços elétricos.
+
+---
+
+## Monte este orçamento em 2 minutos
+
+Não perca tempo montando proposta na mão: veja como funciona o [Orcei Fácil](https://orceifacil.com.br/?utm_source=blog-orceifacil&utm_medium=post-conteudo&utm_campaign=monetizacao-automatica&utm_content=post-fim) — descreva o serviço do seu jeito e a IA gera um orçamento profissional em PDF, com link de aprovação para o cliente. O primeiro orçamento é grátis, sem cartão.
+
+Quer precificar antes? Use a [calculadora gratuita de quanto cobrar](https://blog.orceifacil.com.br/ferramentas/calculadora-quanto-cobrar/) e baixe o [pack gratuito de modelos de orçamento](https://blog.orceifacil.com.br/materiais/pack-modelos-orcamento/).
