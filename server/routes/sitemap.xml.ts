@@ -11,7 +11,7 @@ export default defineEventHandler((event) => {
 
   if (fs.existsSync(postsDir)) {
     const files = fs.readdirSync(postsDir).filter(f => f.endsWith('.md'))
-    postUrls = files.map(file => {
+    postUrls = files.filter(file => !/^canonical:/m.test(fs.readFileSync(path.join(postsDir, file), 'utf8'))).map(file => {
       const fullPath = path.join(postsDir, file)
       const content = fs.readFileSync(fullPath, 'utf8')
       

@@ -174,7 +174,7 @@ if (doc.value) {
 
   useHead({
     link: [
-      { rel: 'canonical', href: currentUrl.value }
+      { rel: 'canonical', href: (doc.value as any).canonical || currentUrl.value }
     ],
     script: [
       {

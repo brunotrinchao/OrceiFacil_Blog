@@ -1,5 +1,6 @@
 ---
 title: "Quanto cobrar por limpeza de caixa d'água: Tabela 2024"
+canonical: "https://blog.orceifacil.com.br/blog/quanto-cobrar-limpeza-caixa-dagua-tabela-litragem"
 description: "Descubra quanto cobrar pela limpeza de caixa d'água com nossa tabela por litragem atualizada. Guia essencial para prestadores de serviços."
 topic: "Quanto cobrar por limpeza de caixa d'água: tabela por litragem"
 slug: "quanto-cobrar-limpeza-caixa-dagua-tabela"
