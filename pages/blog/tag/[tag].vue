@@ -24,6 +24,7 @@ useSeoMeta({
   description: `Confira todos os artigos e guias marcados com a tag ${tagSlug}.`,
   ogUrl: `${siteUrl}/blog/tag/${tagSlug}`
 })
+useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/blog/tag/${tagSlug}` }] })
 </script>
 
 <template>

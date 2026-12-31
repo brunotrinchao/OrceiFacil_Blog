@@ -17,6 +17,7 @@ export default defineContentConfig({
         tags: z.array(z.string()),
         keywords: z.array(z.string()),
         readTime: z.string(),
+        canonical: z.string().optional(),
         author: z.object({
           name: z.string().default('Redação Orcei Fácil'),
           role: z.string().default('Especialistas em Orçamentos e Vendas'),

@@ -26,6 +26,7 @@ useSeoMeta({
   ogTitle: `Artigos sobre ${categoryName.value} — Orcei Fácil`,
   ogUrl: `${siteUrl}/blog/categoria/${categoriaSlug}`
 })
+useHead({ link: [{ rel: 'canonical', href: `${siteUrl}/blog/categoria/${categoriaSlug}` }] })
 </script>
 
 <template>

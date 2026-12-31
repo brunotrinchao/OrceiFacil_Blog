@@ -1,5 +1,6 @@
 ---
 title: "Quanto Cobrar por Limpeza de Caixa d'Água: Tabela por Litragem"
+canonical: "https://blog.orceifacil.com.br/blog/quanto-cobrar-limpeza-caixa-dagua-tabela-litragem"
 description: "A limpeza de caixa d'água é um serviço fundamental para manter a qualidade da água potável em residências, empresas e instituições. Além de garantir a saúde dos"
 topic: "Quanto cobrar por limpeza de caixa d'água: tabela por litragem"
 slug: "quanto-cobrar-por-limpeza-de-caixa-d-agua-tabela-por-litrage"
